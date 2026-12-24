@@ -1,6 +1,6 @@
 module github.com/ohstr/registry-pass
 
-go 1.26.9
+go 1.26.12
 
 require (
 	github.com/fsnotify/fsnotify v1.10.1

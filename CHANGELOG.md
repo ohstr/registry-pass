@@ -6,7 +6,7 @@
 
 - Adds `membership.pubkeyField` (default `pubkey`), the content field a
   membership record keeps the member's key in, so records that name it `npub`
-  grant access.
+  grant access. (#9)
 
 ## [0.3.0]
 
