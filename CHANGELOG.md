@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1]
+
+### Security
+
+- Builds with Go 1.26.12, which fixes five vulnerabilities in the Go standard
+  library that 0.4.0 is affected by, among them GO-2026-6809 in `crypto/x509`.
+  Nothing else changes. (#10)
+
 ## [0.4.0]
 
 ### Added
